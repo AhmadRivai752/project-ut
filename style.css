@@ -1,0 +1,136 @@
+body{
+  font-family: 'Times New Roman', Times, serif;
+  margin: 0;
+  padding: 100px;
+  background: linear-gradient(to right, #dfe9f3, #ffffff);
+}
+
+/* Container */
+.container{
+  max-width: 1100px;
+  margin: auto;
+  background: white;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+/* Judul */
+h1{
+  text-align: center;
+  color: #003366;
+  margin-bottom: 25px;
+}
+
+/* Table */
+table{
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  background: white;
+  overflow: hidden;
+  border-radius: 10px;
+}
+
+table, th, td{
+  border: 1px solid #ddd;
+}
+
+th{
+  background: #0047ab;
+  color: white;
+  text-align: center;
+}
+
+th, td{
+  padding: 12px;
+}
+
+tr:nth-child(even){
+  background: #f9f9f9;
+}
+
+tr:hover{
+  background: #eef5ff;
+  transition: 0.3s;
+}
+
+/* Input */
+input, select{
+  padding: 10px;
+  margin: 5px 0;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  width: 250px;
+}
+
+/* Button */
+button{
+  padding: 10px 18px;
+  border: none;
+  border-radius: 8px;
+  background: #0047ab;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover{
+  background: #002f73;
+}
+
+/* Status stok */
+.aman{
+  color: green;
+  font-weight: bold;
+}
+
+.menipis{
+  color: orange;
+  font-weight: bold;
+}
+
+.kosong{
+  color: red;
+  font-weight: bold;
+}
+
+/* Form */
+.form-box{
+  background: #fdfdfd;
+  padding: 20px;
+  margin-top: 20px;
+  border-radius: 12px;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.08);
+}
+
+/* Menu */
+.menu{
+  text-align: center;
+  margin-top: 20px;
+}
+
+.menu a{
+  display: inline-block;
+  padding: 12px 20px;
+  background: #0047ab;
+  color: white;
+  text-decoration: none;
+  margin-right: 10px;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+.menu a:hover{
+  background: #002f73;
+  transform: translateY(-2px);
+}
+
+/* Link kembali */
+a{
+  text-decoration: none;
+}
+
+a:hover{
+  opacity: 0.9;
+}
